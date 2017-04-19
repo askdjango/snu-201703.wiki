@@ -3,8 +3,8 @@
 
 Visual Studio Code 설정에 아래 코드 추가
 
-```
+```json
 "python.linting.pylintArgs": [
-"--load-plugins", "pylint_django"
+    "--load-plugins", "pylint_django"
 ]
 ```
